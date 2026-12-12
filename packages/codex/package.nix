@@ -11,13 +11,13 @@
   versionCheckHook,
   installShellCompletions ? stdenvNoCC.buildPlatform.canExecute stdenvNoCC.hostPlatform,
 }: let
-  version = "0.177.0";
+  version = "0.177.3";
 
   hashes = {
-    x86_64-linux = "sha256-e/jiT840rEYbS0/rmQMIMe0IPuOcOjJvqt9Xt17vrhQ=";
-    aarch64-linux = "sha256-RwFXgABD1h7bf0EaAGFDrAlQyLw8riIE5yffjltl3u0=";
-    x86_64-darwin = "sha256-kARwH0cAdXTwnq/Jyx/AQsBgqNXdSvL5Uawd1eAIjLI=";
-    aarch64-darwin = "sha256-aztGG7XyLtQEkbJf8gxbRse51R145T8BjvzyNc3Bk6E=";
+    x86_64-linux = "sha256-OFrSO6blyD/s09uo4B8Dsao/htGD4IKKDnr4aZ8NuFA=";
+    aarch64-linux = "sha256-osyAy4T3KSFtDFIwSss1jN5vCJmxUwa7yB6ZXs7lUAI=";
+    x86_64-darwin = "sha256-QNtRlZX+OO0ZMCnLsA1JI01hL0pmHLU+ZnjbbU6To4k=";
+    aarch64-darwin = "sha256-XNf8R1K3+QQ/y78Abr47xzPHFx7lzb8Rb9Q98ZSblzY=";
   };
 
   triples = {
